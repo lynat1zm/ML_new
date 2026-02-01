@@ -1,3 +1,6 @@
 .venv
 data/
 04-Конкурсное-задание.odt
+pg_data
+postgres-data
+metabase-data
