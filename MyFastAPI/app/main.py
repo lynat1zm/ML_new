@@ -18,5 +18,5 @@ async def read_items(lat: float, lon: float, db: AsyncSession = Depends(get_db))
         (Track_analysis.longitude == lon)
     )
     result = await db.execute(stmt)
-    items = result.scalars().first()
-    return [{"track_id": item.track_id, "latitude": item.latitude, "longitude": item.longitude, "danger": item.danger, "fire_danger": item.fire_danger, "water_danger": item.water_danger, "difficult": item.difficult_level} for item in items]
+    items = result.scalars().all()
+    return [{"track_id": item.track_id, "latitude": item.latitude, "longitude": item.longitude, "danger": item.danger, "difficult": item.difficult_level} for item in items]

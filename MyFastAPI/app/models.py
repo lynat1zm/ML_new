@@ -10,7 +10,5 @@ class Track_analysis(Base):
     track_id = Column(Integer, primary_key=True)
     latitude = Column(Float)
     longitude = Column(Float)
-    water_danger = Column(Float)
-    fire_danger = Column(Float)
     danger = Column(Integer)
     difficult_level = Column(Integer)
