@@ -4,3 +4,4 @@ data/
 pg_data
 postgres-data
 metabase-data
+__pycache__
