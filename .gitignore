@@ -5,3 +5,5 @@ pg_data
 postgres-data
 metabase-data
 __pycache__
+api
+cache
