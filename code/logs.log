@@ -1,0 +1,16 @@
+INFO:root:test
+INFO:root:Файл загружен: https://caucasia.ru/gpx/8EWQAV62.gpx
+INFO:root:Файл загружен: https://caucasia.ru/gpx/CPOQQN9R.gpx
+INFO:root:Изображения треков сохранены по пути ../data/img
+INFO:root:Регион сохранен и записан для трека track1.gpx
+INFO:root:Тип местности успешно сохранен и записан для трека track1.gpx
+INFO:root:Температура сохранена и записана для трека track1.gpx
+INFO:root:Регион сохранен и записан для трека track0.gpx
+INFO:root:Тип местности успешно сохранен и записан для трека track0.gpx
+INFO:root:Температура сохранена и записана для трека track0.gpx
+Traceback (most recent call last):
+  File "/home/vlad/coding/ML_new/code/module_a_new.py", line 72, in <module>
+    os.makedirs(filepath, exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '../data'
